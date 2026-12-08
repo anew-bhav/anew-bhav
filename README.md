@@ -2,7 +2,7 @@
 
 Senior engineer in Bengaluru, 8 years across frontend, backend and infrastructure. These days I keep a large multi-tenant SaaS platform reliable at a US-based edtech company: following problems across system boundaries to the real root cause, then turning the fix into something repeatable.
 
-- Led incident triage and cut ticket resolution time from **~5 days to ~2 days**, bringing LLM-assisted root-cause suggestions into the flow
+- Owned the support queue end to end and cut ticket resolution time from **~5 days to ~2 days**, bringing LLM-assisted root-cause suggestions into the flow
 - Led a zero-downtime migration of transactional email at **300k+ sends a day**
 - Lately: LLM infrastructure, inference, and agent tooling
 
