@@ -11,6 +11,7 @@ Senior engineer in Bengaluru, 8 years across frontend, backend and infrastructur
 | Project | What it is |
 |---|---|
 | [**litellm-guard**](https://github.com/anew-bhav/litellm-guard) | Cost guard and call capture for a LiteLLM proxy |
+| [**PairCanvas**](https://github.com/anew-bhav/paircanvas) | Android app for drawing together in real time: two phones, one canvas, peer to peer over WebRTC, with a [signalling server](https://github.com/anew-bhav/paircanvas-signalling-server) built to survive flaky mobile networks |
 | [**dangerous-inference**](https://github.com/anew-bhav/dangerous-inference) | Learning LLM inference by predicting, measuring and explaining: from HF `generate` to my own engine vs vLLM |
 
 ### Open source
