@@ -10,7 +10,7 @@ Senior engineer in Bengaluru, 8 years across frontend, backend and infrastructur
 
 | Project | What it is |
 |---|---|
-| [**litellm-guard**](https://github.com/anew-bhav/litellm-guard) | Spend cap, ledger and call capture for a LiteLLM proxy, plus findings: why a Gemini 402 reached clients as a 500, and what thought signatures cost in long agent runs |
+| [**litellm-guard**](https://github.com/anew-bhav/litellm-guard) | Cost guard for a LiteLLM proxy, and why a Gemini 402 reached clients as a 500 |
 | [**dangerous-inference**](https://github.com/anew-bhav/dangerous-inference) | Learning LLM inference by predicting, measuring and explaining: from HF `generate` to my own engine vs vLLM |
 
 ### Open source
