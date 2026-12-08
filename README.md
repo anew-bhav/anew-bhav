@@ -1,6 +1,6 @@
 ### Hi, I'm Anubhav 👋
 
-Senior engineer in Bengaluru, 8 years across frontend, backend and infrastructure. These days I keep a large multi-tenant SaaS platform reliable at [PowerSchool](https://www.powerschool.com/): following problems across system boundaries to the real root cause, then turning the fix into something repeatable.
+Senior engineer in Bengaluru, 8 years across frontend, backend and infrastructure. These days I keep a large multi-tenant SaaS platform reliable at a US-based edtech company: following problems across system boundaries to the real root cause, then turning the fix into something repeatable.
 
 - Helped cut customer time-to-resolution from **~5 days to ~3 hours** with proactive tenant-level detection and LLM-assisted incident triage
 - Led a zero-downtime migration of transactional email at **300k+ sends a day**
